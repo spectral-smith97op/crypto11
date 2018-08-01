@@ -33,4 +33,5 @@ func TestInitializeFromConfig(t *testing.T) {
 	config.TokenLabel = "NoSuchToken"
 	//assert.Panics(Configure(config), "Invalid config should panic")
 	ConfigureFromFile("config")
+	Close()
 }
